@@ -1,0 +1,6 @@
+{
+  "name": "Kanso Market",
+  "description": "Multi-vendor architectural objects and studio hardware marketplace with customer storefront, vendor fulfillment portal, and admin governance console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
